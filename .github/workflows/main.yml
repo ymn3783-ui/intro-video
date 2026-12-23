@@ -29,7 +29,7 @@ jobs:
           python script.py
 
       - name: Upload video
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: output-video
           path: video.mp4
